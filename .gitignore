@@ -1,0 +1,15 @@
+# Original zip extras (this repo ships only the Python converter)
+PNG2Cube.exe
+png2cube-py-script.txt
+README - png2cube for Linux.txt
+README - PNG2Cube for Windows.txt
+
+# Local Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Converter output
+*.cube
