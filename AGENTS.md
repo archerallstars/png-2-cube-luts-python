@@ -18,7 +18,7 @@ Follow the elementary-coder skill on every edit to `png2cube.py` and on every ne
 
 - `png2cube.py` — converter
 - `PictureFX_Chocolate.png` — sample 512×512 16-bit HALD
-- `README.md`, `AGENTS.md`, `TESTING.md`, `SECURITY.md`, `requirements.txt`
+- `README.md`, `AGENTS.md`, `TESTING.md`, `SECURITY.md`, `LICENSE`, `requirements.txt`
 - `docs/features/png-to-cube/` — locked decisions
 
 Do not add the original Windows `.exe`, `png2cube-py-script.txt`, or the old zip README `.txt` files.

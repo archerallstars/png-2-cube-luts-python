@@ -75,6 +75,10 @@ Wrote PictureFX_Chocolate.cube (LUT_3D_SIZE 64, 16-bit source, native 64)
 - 16-bit PNGs are stored at full 16-bit precision in the `.cube` (values 0.0–1.0, eight decimal places). Pillow is not used; it would reduce 16-bit RGB to 8-bit.
 - A `.cube` file is plain text.
 
+## License
+
+[MIT](LICENSE). You may use, copy, modify, merge, publish, distribute, sublicense, and sell this software, as long as you keep the copyright notice and permission notice.
+
 ## Credits
 
 The original png2cube idea, Windows zip, and the Chocolate sample HALD come from [Open Source Photography](https://opensource.photography) / PictureFX. This repository is a Python converter with 16-bit PNG loading, optional LUT resize, and directory batch mode.

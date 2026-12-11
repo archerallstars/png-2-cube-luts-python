@@ -15,12 +15,13 @@ Pointers: [AGENTS.md](../../../AGENTS.md), [TESTING.md](../../../TESTING.md), [S
 | Batch | `-d` / `--directory` converts `.png` files in that folder only (not recursive). `-o` / `--output-directory` is optional. |
 | Title in batch | Each file's stem. `--title` is single-file only. |
 | Dependencies | Python 3 + NumPy |
+| License | MIT |
 
 ## What shipped
 
 - `png2cube.py` — convert, 16-bit load, `--size`, `-d/--directory`, `-o/--output-directory`
 - `PictureFX_Chocolate.png` — sample 512×512 16-bit HALD
-- `README.md`, `AGENTS.md`, `TESTING.md`, `SECURITY.md`, `requirements.txt`
+- `README.md`, `AGENTS.md`, `TESTING.md`, `SECURITY.md`, `LICENSE`, `requirements.txt`
 
 ## Live-pass session notes
 

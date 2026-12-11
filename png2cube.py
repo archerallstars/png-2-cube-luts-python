@@ -4,6 +4,8 @@ png2cube.py
 
 Convert a HALD PNG LUT into an Adobe-style .cube 3D LUT file.
 
+License: MIT (see LICENSE).
+
 Upgraded for elementary-coder: descriptive names + required comments added;
 overall structure and ordering taken from the supplied skeleton. This build
 adds 16-bit PNG loading (Pillow reduces 16-bit RGB to 8-bit), optional
