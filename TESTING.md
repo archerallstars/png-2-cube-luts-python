@@ -16,6 +16,7 @@ Live verification outline for png2cube. Check a box only after that feature ran 
 - [x] `-d/--directory` converts every `.png` in a folder into `.cube` files
 - [x] `-o/--output-directory` writes those cubes into a separate folder
 - [x] Tiny 16-bit identity HALD (8×8, native size 4) round-trips known sample values
+- [x] Without `--title`, TITLE is the input PNG stem even when the output `.cube` name differs
 
 ## Not features
 

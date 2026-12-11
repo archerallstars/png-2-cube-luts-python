@@ -191,7 +191,10 @@ def main() -> None:
     argument_parser.add_argument(
         "--title",
         default=None,
-        help="TITLE line for single-file mode (default: output file name)",
+        help=(
+            "TITLE line for single-file mode (default: input PNG file name "
+            "without the extension)"
+        ),
     )
     argument_parser.add_argument(
         "-s",
@@ -271,15 +274,15 @@ def main() -> None:
                         )
                         process_exit_code = 1
                     else:
-                        cube_title = parsed_arguments.title
-                        if cube_title is None:
-                            cube_title = Path(
-                                parsed_arguments.output_cube
-                            ).stem
-                        else:
-                            pass
                         input_hald_png_path = parsed_arguments.modified_png
                         output_cube_file_path = parsed_arguments.output_cube
+                        cube_title = parsed_arguments.title
+                        if cube_title is None:
+                            # Default TITLE is the original HALD file name,
+                            # not the .cube output name.
+                            cube_title = Path(input_hald_png_path).stem
+                        else:
+                            pass
                         try:
                             cube_convert_hald_png_file(
                                 input_hald_png_path=input_hald_png_path,

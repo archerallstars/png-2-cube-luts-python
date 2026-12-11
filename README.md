@@ -45,6 +45,8 @@ python3 png2cube.py input.png output.cube --title "My Look"
 python3 png2cube.py input.png output.cube --size 33 --title "My Look"
 ```
 
+`--title` is optional. When you omit it, TITLE is the input PNG file name without the extension (so `Look.png` → `Look`), even if the `.cube` file has a different name.
+
 `--size` / `-s` is the output `LUT_3D_SIZE` (for example `33` for many cameras and Resolve). It must be at least 2 and no larger than the PNG native size. Default: native size. Downsampling uses trilinear interpolation.
 
 ### A folder of PNG files
@@ -59,7 +61,7 @@ python3 png2cube.py -d ./hald_pngs -o ./cube_luts --size 33
 ### Try the sample
 
 ```bash
-python3 png2cube.py PictureFX_Chocolate.png PictureFX_Chocolate.cube --title "PictureFX Chocolate"
+python3 png2cube.py PictureFX_Chocolate.png PictureFX_Chocolate.cube
 python3 png2cube.py PictureFX_Chocolate.png PictureFX_Chocolate_33.cube --size 33
 ```
 

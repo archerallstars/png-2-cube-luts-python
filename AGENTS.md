@@ -37,6 +37,8 @@ python3 -m venv .venv
 
 Stay on HALD PNG → `.cube` unless the user asks otherwise. Do not add ReShade unwrapped-cube layout, recursive directory walk, identity HALD generation, or “apply LUT to a photo” without an explicit request.
 
+`--title` is optional. When it is omitted, TITLE is the input PNG stem (`Path(input_hald_png_path).stem`), not the output `.cube` stem.
+
 Do not load RGB PNG with Pillow. Pillow reduces 16-bit RGB to 8-bit. The in-process PNG reader in `png2cube.py` is the path that keeps 16-bit samples.
 
 When you change convert, resize, batch, or decode behavior, update `TESTING.md` boxes for the features you touched and run those live checks before you claim they work.

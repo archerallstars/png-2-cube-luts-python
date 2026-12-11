@@ -13,7 +13,7 @@ Pointers: [AGENTS.md](../../../AGENTS.md), [TESTING.md](../../../TESTING.md), [S
 | Output | `.cube` with `LUT_3D_SIZE`, domain 0..1, 8 decimal places |
 | Resize | `--size` / `-s` downsamples with trilinear interpolation. No upscale. |
 | Batch | `-d` / `--directory` converts `.png` files in that folder only (not recursive). `-o` / `--output-directory` is optional. |
-| Title in batch | Each file's stem. `--title` is single-file only. |
+| Title | Optional `--title`. Default is the input PNG stem. Batch always uses each PNG stem. `--title` is ignored in directory mode. |
 | Dependencies | Python 3 + NumPy |
 | License | MIT |
 
